@@ -3,9 +3,9 @@ kind: Service
 metadata:
   name: exam2025-service
 spec:
-  type: 
+  type: LoadBalancer
   selector:
-    app: examn2025
+    app: exam2025
   ports:
     - protocol: TCP
       port: 80
