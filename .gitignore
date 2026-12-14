@@ -8,3 +8,13 @@ terraform.tfstate
 terraform.tfstate.backup
 .terraform.lock.hcl
 
+.venv/
+__pycache__/
+*.json
+.env
+
+gha-creds-*.json
+.venv/
+*.tfstate*
+.terraform/
+

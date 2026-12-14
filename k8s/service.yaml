@@ -1,12 +1,12 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: 
+  name: exam2025-service
 spec:
   type: 
   selector:
-    app: 
+    app: examn2025
   ports:
     - protocol: TCP
       port: 80
-      targetPort: 
+      targetPort: 5000

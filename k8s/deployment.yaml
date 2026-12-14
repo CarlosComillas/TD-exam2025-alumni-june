@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: 
+  name: exam2025
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: 
+      app: exam2025
   template:
     metadata:
       labels:
-        app: 
+        app: exam2025
     spec:
       containers:
       - name: exam2025
-        image: gcr.io/xxxxxx/exam2025:latest
+        image: us-central1-docker.pkg.dev/imat-td-2026-202310853/examen-repo/exam2025:latest
         imagePullPolicy: Always
         ports:
-        - containerPort: 
+        - containerPort: 5000
         env:
           - name: GCP_BUCKET_NAME
             value: "REPLACE_BUCKET_NAME"
@@ -25,6 +25,6 @@ spec:
           periodSeconds: 1
           httpGet:
             path: /probe
-            port: 
+            port: 5000
 
 
